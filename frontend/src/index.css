@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-earendel-gold: #d4af37;
+  --color-earendel-dark: #0a0a0a;
+  --color-earendel-purple: #4a1d96;
+
+  /* Faction Colors */
+  --color-faction-abismo: #ff4d4d;
+  --color-faction-aethelgard: #00ffff;
+  --color-faction-elysium: #ffd700;
+  --color-faction-lumaine: #e0e0e0;
+  --color-faction-necropolis: #9d00ff;
+
+  /* Faction Backgrounds */
+  --color-bg-abismo: #2a0a0a;
+  --color-bg-aethelgard: #0a2a2a;
+  --color-bg-elysium: #2a2a0a;
+  --color-bg-lumaine: #1a1a1a;
+  --color-bg-necropolis: #1a0a2a;
+
+  /* Fonts */
+  --font-sans: Inter, sans-serif;
+
+  /* Shadows */
+  --shadow-glow-abismo: 0 0 15px rgba(255, 77, 77, 0.5);
+  --shadow-glow-aethelgard: 0 0 15px rgba(0, 255, 255, 0.5);
+  --shadow-glow-elysium: 0 0 15px rgba(255, 215, 0, 0.5);
+  --shadow-glow-lumaine: 0 0 15px rgba(224, 224, 224, 0.5);
+  --shadow-glow-necropolis: 0 0 15px rgba(157, 0, 255, 0.5);
+}
+
+@layer base {
+  body {
+    @apply bg-earendel-dark text-white font-sans;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-black;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-earendel-purple rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-violet-600;
+}

@@ -1,0 +1,27 @@
+/* Custom Arcanic Cursor */
+* {
+    cursor: url('/cursor.png') 16 16, auto;
+}
+
+/* Ensure clickable elements still show pointer */
+a,
+button,
+[role="button"],
+input[type="submit"],
+input[type="button"] {
+    cursor: url('/cursor.png') 16 16, pointer;
+}
+
+/* Text selection cursor */
+input[type="text"],
+textarea,
+[contenteditable="true"] {
+    cursor: url('/cursor.png') 16 16, text;
+}
+
+/* Hide default cursor trail on touch devices */
+@media (hover: none) {
+    body {
+        cursor: auto;
+    }
+}
